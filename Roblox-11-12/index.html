@@ -1,0 +1,447 @@
+                    <!DOCTYPE html>
+                    <html lang="ru">
+                    <head>
+                        <meta charset="UTF-8">
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                        <title>Создание Obby 🚀</title>
+                        <link href="style.css?v=obby_super_final" rel="stylesheet" type="text/css" />
+                    </head>
+                    <body>
+                        <div class="roblox-background">
+                            <div class="cloud cloud-1"></div><div class="cloud cloud-2"></div><div class="cloud cloud-3"></div>
+                            <div class="cloud cloud-4"></div><div class="cloud cloud-5"></div><div class="cloud cloud-6"></div>
+                        </div>
+
+                        <div id="presentation-container">
+
+                            <div class="slide active" id="slide-1">
+                                <h1 class="roblox-title" style="margin-bottom: 15px;">Создание первой игры: Obby</h1>
+                                <div class="obby-refs-grid">
+                                    <img src="Obby1.jpg" alt="Obby 1" class="obby-ref-img">
+                                    <img src="Obby2.jpg" alt="Obby 2" class="obby-ref-img">
+                                    <img src="Obby3.jpg" alt="Obby 3" class="obby-ref-img">
+                                    <img src="Obby4.jpg" alt="Obby 4" class="obby-ref-img">
+                                </div>
+                                <p style="font-size: 24px; margin-top: 15px; font-weight: bold; color: #0074BD;">Сегодня мы начнем создавать самую популярную игру в Roblox — полосу препятствий (Obby)!</p>
+                            </div>
+
+                            <div class="slide" id="slide-2">
+                                <h2 class="blue-heading">План на урок 🎯</h2>
+                                <div class="info-box" style="text-align: left; padding: 30px 40px;">
+                                    <ul class="goals-list">
+                                        <li>🛠️ Изучим инструменты моделирования.</li>
+                                        <li>⚓ Поймем, зачем нужен Anchor (Якорь).</li>
+                                        <li>🎨 Разберем свойства объектов (Color, Transparency).</li>
+                                        <li>🧭 Узнаем, как писать полные пути к объектам.</li>
+                                        <li>💻 Напишем циклы для крутых ловушек!</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-3">
+                                <h2 class="blue-heading">Инструменты строителя 🛠️</h2>
+                                <p style="margin-bottom: 30px;">С помощью этих кнопок мы будем строить уровень:</p>
+                                <div class="tools-grid">
+                                    <div class="tool-card">
+                                        <img src="Select.jpeg" alt="Select Tool" class="tool-image">
+                                        <h3 style="color: #0074BD;">Select</h3>
+                                        <p style="font-size: 16px;">Выделяет деталь</p>
+                                    </div>
+                                    <div class="tool-card">
+                                        <img src="Move.jpeg" alt="Move Tool" class="tool-image">
+                                        <h3 style="color: #0074BD;">Move</h3>
+                                        <p style="font-size: 16px;">Двигает деталь</p>
+                                    </div>
+                                    <div class="tool-card">
+                                        <img src="Scale.jpeg" alt="Scale Tool" class="tool-image">
+                                        <h3 style="color: #0074BD;">Scale</h3>
+                                        <p style="font-size: 16px;">Меняет размер</p>
+                                    </div>
+                                    <div class="tool-card">
+                                        <img src="Rotate.jpeg" alt="Rotate Tool" class="tool-image">
+                                        <h3 style="color: #0074BD;">Rotate</h3>
+                                        <p style="font-size: 16px;">Вращает деталь</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-4">
+                                <h2 class="blue-heading">Главные окна разработчика 🗂️</h2>
+                                <p style="margin-bottom: 25px;">Справа на экране вы увидите два самых важных окна:</p>
+                                <div style="display: flex; gap: 40px; width: 100%; max-width: 950px; margin: 0 auto;">
+                                    <div class="window-card" style="margin: 0; display: flex; flex-direction: column;">
+                                        <h3>📁 Explorer (Проводник)</h3>
+                                        <p style="margin-bottom: 15px; flex-grow: 1;">Здесь хранятся все объекты вашей игры: земля, небо, игроки, скрипты и детали (Parts).</p>
+                                        <img src="Explorer.png" alt="Explorer Window" class="theory-image">
+                                    </div>
+                                    <div class="window-card" style="margin: 0; display: flex; flex-direction: column;">
+                                        <h3>🎨 Properties (Свойства)</h3>
+                                        <p style="margin-bottom: 15px; flex-grow: 1;">Здесь можно изменить всё у выбранного объекта: цвет, размер, прозрачность и материал.</p>
+                                        <img src="Properties.png" alt="Properties Window" class="theory-image">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-5">
+                                <h2 class="blue-heading">Задание 1: Построй лобби! 🏗️</h2>
+                                <div class="info-box" style="text-align: left; margin-bottom: 10px;">
+                                    <ol style="padding-left: 20px; line-height: 1.6; font-size: 20px; margin: 0;">
+                                        <li>Создай <b>SpawnLocation</b> (здесь игрок появляется).</li>
+                                        <li>Добавь блок (Part) и построй платформы для прыжков (используй <b>Scale</b> и <b>Move</b>).</li>
+                                    </ol>
+                                </div>
+                                <img src="Zadanie1.png" alt="Задание 1" class="task-image-clean" style="max-height: 40vh;">
+                            </div>
+
+                            <div class="slide" id="slide-6">
+                                <h2 class="blue-heading">Главное правило: Якорь (Anchor) ⚓</h2>
+                                <p style="margin-bottom: 15px;">Если ты запустишь игру сейчас, твои платформы рухнут вниз! В Roblox работает гравитация. Посмотри:</p>
+                                <div class="anchor-container">
+                                    <div class="anchor-box">
+                                        <h3 style="color: #e74c3c;">❌ Без Якоря</h3>
+                                        <div class="anchor-demo demo-sky">
+                                            <img src="Block.png" class="block-falling" id="demo-block-falling" alt="Block">
+                                        </div>
+                                    </div>
+                                    <div class="anchor-box">
+                                        <h3 style="color: #2ecc71;">✅ С Якорем</h3>
+                                        <div class="anchor-demo demo-sky">
+                                            <img src="Block.png" class="block-static" alt="Block">
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="action-btn" style="margin-top: 20px;" onclick="runAnchorSimulation()">▶️ Запустить симуляцию</button>
+                                <p style="color: #e74c3c; font-weight: bold; margin-top: 15px; font-size: 22px;">Выдели все свои платформы и нажми кнопку Anchor!</p>
+                            </div>
+
+                            <div class="slide" id="slide-7">
+                                <h2 class="blue-heading">Теория: Свойства объектов 🎨</h2>
+                                <p style="margin-bottom: 15px;">У каждого блока есть окно <b>Properties</b>. Меняя их, мы можем создавать интересные испытания!</p>
+                                <div class="properties-grid">
+                                    <div class="prop-card">
+                                        <div class="prop-icon" style="background: #ff7675;">🎨</div>
+                                        <h3>BrickColor</h3>
+                                        <p>Изменяет цвет детали.</p>
+                                    </div>
+                                    <div class="prop-card">
+                                        <div class="prop-icon" style="background: #74b9ff;">👻</div>
+                                        <h3>Transparency</h3>
+                                        <p>Прозрачность (от 0 до 1). При 1 деталь невидимая!</p>
+                                    </div>
+                                    <div class="prop-card">
+                                        <div class="prop-icon" style="background: #a29bfe;">🧱</div>
+                                        <h3>Material</h3>
+                                        <p>Меняет текстуру (Неон, Лед, Стекло).</p>
+                                    </div>
+                                    <div class="prop-card">
+                                        <div class="prop-icon" style="background: #fdcb6e;">🚶‍♂️</div>
+                                        <h3>CanCollide</h3>
+                                        <p>Коллизия. Если отключить, сквозь деталь можно пройти!</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-8">
+                                <h2 class="blue-heading">Проверка: Соедини свойства 🧩</h2>
+                                <p style="margin-bottom: 20px;">Кликни на английское свойство слева, а затем на его перевод справа!</p>
+                                <div class="match-container">
+                                    <div class="match-col" id="match-left">
+                                        <button class="match-btn" data-val="BrickColor" onclick="selectMatch(this, 'en')">BrickColor</button>
+                                        <button class="match-btn" data-val="CanCollide" onclick="selectMatch(this, 'en')">CanCollide</button>
+                                        <button class="match-btn" data-val="Material" onclick="selectMatch(this, 'en')">Material</button>
+                                        <button class="match-btn" data-val="Transparency" onclick="selectMatch(this, 'en')">Transparency</button>
+                                    </div>
+                                    <div class="match-col" id="match-right">
+                                        <button class="match-btn" data-val="Материал" onclick="selectMatch(this, 'ru')">Материал</button>
+                                        <button class="match-btn" data-val="Цвет" onclick="selectMatch(this, 'ru')">Цвет</button>
+                                        <button class="match-btn" data-val="Прозрачность" onclick="selectMatch(this, 'ru')">Прозрачность</button>
+                                        <button class="match-btn" data-val="Коллизия (Плотность)" onclick="selectMatch(this, 'ru')">Коллизия (Плотность)</button>
+                                    </div>
+                                </div>
+                                <p id="match-feedback" class="feedback-text" style="font-size: 24px; margin-top: 20px; height: 30px;"></p>
+                            </div>
+
+                            <div class="slide" id="slide-9">
+                                <h2 class="blue-heading">Шаг 2: Что такое Алгоритм? 🤖</h2>
+                                <p>Прежде чем писать код для ловушек, нужно понять, как мыслит компьютер. Ему нужны чёткие инструкции шаг за шагом. Это и есть <b>Алгоритм</b>.</p>
+                                <div class="info-box" style="margin-top: 20px; max-width: 800px;">
+                                    <h3 style="color: #0074BD; margin-bottom: 15px;">Алгоритм "Сделать бутерброд":</h3>
+                                    <ul style="text-align: left; padding-left: 40px; font-size: 20px; line-height: 1.8;">
+                                        <li>1. Взять кусок хлеба.</li>
+                                        <li>2. Намазать масло.</li>
+                                        <li>3. Положить кусок сыра.</li>
+                                    </ul>
+                                    <p style="margin-top: 15px; font-style: italic; color: #e74c3c;">А если мы сначала положим сыр на стол, а потом будем мазать масло? Получится ерунда! Порядок действий критически важен!</p>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-10">
+                                <h2 class="blue-heading">Собери алгоритм 🧩</h2>
+                                <p>Кликай по блокам, чтобы соединить их в правильный алгоритм "Заварить чай"!</p>
+                                <div class="scratch-builder-area" id="algo-answer-box"></div>
+                                <div class="scratch-bank" id="algo-word-bank">
+                                    <button class="scratch-btn" onclick="addWordTo(this, 'algo-answer-box', 'algo-word-bank')">Налить кипяток</button>
+                                    <button class="scratch-btn" onclick="addWordTo(this, 'algo-answer-box', 'algo-word-bank')">Положить пакетик чая</button>
+                                    <button class="scratch-btn" onclick="addWordTo(this, 'algo-answer-box', 'algo-word-bank')">Взять пустую кружку</button>
+                                    <button class="scratch-btn" onclick="addWordTo(this, 'algo-answer-box', 'algo-word-bank')">Подождать 3 минуты</button>
+                                </div>
+                                <div style="display: flex; gap: 15px; margin-top: 20px;">
+                                    <button class="action-btn red-btn" onclick="resetBuilder('algo-answer-box', 'algo-word-bank', 'algo-feedback')">🔄 Сброс</button>
+                                    <button class="action-btn" onclick="checkScratchAlgorithm()">✅ Проверить</button>
+                                </div>
+                                <p id="algo-feedback" class="feedback-text"></p>
+                            </div>
+
+                            <div class="slide" id="slide-11">
+                                <h2 class="blue-heading">Как найти объект? (Путь) 🗺️</h2>
+                                <p>Скрипт слепой, мы должны указать ему <b>Путь</b> через точку к нужной детали!</p>
+                                <div class="windows-container" style="align-items: center; margin-top: 30px;">
+                                    <div class="window-card">
+                                        <h3 style="color: #d35400;">В реальной жизни:</h3>
+                                        <p style="font-size: 22px; font-family: monospace; color: #d35400; font-weight: bold; margin-top: 15px;">Страна . Город . Дом</p>
+                                    </div>
+                                    <div class="window-card">
+                                        <h3 style="color: #0074BD;">В игре Roblox:</h3>
+                                        <p style="font-size: 24px; font-family: monospace; color: #0074BD; font-weight: 900; margin-top: 15px;">game . Workspace . Part</p>
+                                    </div>
+                                </div>
+                                <div class="info-box" style="background: #fff3e0; border-color: #f39c12; margin-top: 25px;">
+                                    💡 Папка <b>game</b> — это вся наша игра, а <b>Workspace</b> — это мир, в котором лежат детали.
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-12">
+                                <h2 class="blue-heading">Тренировка: Собери Путь 🧭</h2>
+                                <p>Давай потренируемся! Составь правильный путь до детали (Part).</p>
+                                <div class="code-builder-area code-font" id="path1-answer-box" style="margin-top: 30px;"></div>
+                                <div class="code-words-bank code-font" id="path1-word-bank">
+                                    <button class="word-btn big-word-btn" onclick="addWordTo(this, 'path1-answer-box', 'path1-word-bank')">game</button>
+                                    <button class="word-btn big-word-btn" onclick="addWordTo(this, 'path1-answer-box', 'path1-word-bank')">.</button>
+                                    <button class="word-btn big-word-btn" onclick="addWordTo(this, 'path1-answer-box', 'path1-word-bank')">Workspace</button>
+                                    <button class="word-btn big-word-btn" onclick="addWordTo(this, 'path1-answer-box', 'path1-word-bank')">.</button>
+                                    <button class="word-btn big-word-btn" onclick="addWordTo(this, 'path1-answer-box', 'path1-word-bank')">Part</button>
+                                </div>
+                                <div style="display: flex; gap: 20px; margin-top: 30px;">
+                                    <button class="action-btn red-btn" onclick="resetBuilder('path1-answer-box', 'path1-word-bank', 'path1-feedback')">🔄 Сброс</button>
+                                    <button class="action-btn" onclick="checkPath1()">✅ Проверить</button>
+                                </div>
+                                <p id="path1-feedback" class="feedback-text"></p>
+                            </div>
+
+                            <div class="slide" id="slide-13">
+                                <h2 class="blue-heading" style="margin-bottom: 5px;">Тренировка: Меняем свойства 🎨</h2>
+                                <p style="font-size: 18px; margin-bottom: 10px;">Мы можем дойти до свойства и изменить его через знак <b>=</b>. Собери два кода!</p>
+
+                                <div style="background: #f1f8ff; padding: 10px 15px; border-radius: 12px; width: 100%; max-width: 950px; margin-bottom: 10px; border: 2px solid #0074BD;">
+                                    <p style="font-weight: bold; color: #0074BD; margin-bottom: 5px;">1. Сделай деталь (Part) невидимой (Transparency = 1):</p>
+                                    <div class="code-builder-area compact-builder code-font" id="prop1-answer-box"></div>
+                                    <div class="code-words-bank compact-bank code-font" id="prop1-word-bank">
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop1-answer-box', 'prop1-word-bank')">game</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop1-answer-box', 'prop1-word-bank')">.</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop1-answer-box', 'prop1-word-bank')">Workspace</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop1-answer-box', 'prop1-word-bank')">.</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop1-answer-box', 'prop1-word-bank')">Part</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop1-answer-box', 'prop1-word-bank')">.</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop1-answer-box', 'prop1-word-bank')">Transparency</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop1-answer-box', 'prop1-word-bank')">=</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop1-answer-box', 'prop1-word-bank')">1</button>
+                                    </div>
+                                    <p id="prop1-feedback" class="feedback-text" style="font-size: 16px; margin-top: 5px; min-height: 20px;"></p>
+                                </div>
+
+                                <div style="background: #fff0f0; padding: 10px 15px; border-radius: 12px; width: 100%; max-width: 950px; border: 2px solid #e74c3c;">
+                                    <p style="font-weight: bold; color: #e74c3c; margin-bottom: 5px;">2. Сделай цвет детали (Part) случайным (BrickColor.Random()):</p>
+                                    <div class="code-builder-area compact-builder code-font" id="prop2-answer-box" style="border-color: #e74c3c;"></div>
+                                    <div class="code-words-bank compact-bank code-font" id="prop2-word-bank">
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop2-answer-box', 'prop2-word-bank')">game</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop2-answer-box', 'prop2-word-bank')">.</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop2-answer-box', 'prop2-word-bank')">Workspace</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop2-answer-box', 'prop2-word-bank')">.</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop2-answer-box', 'prop2-word-bank')">Part</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop2-answer-box', 'prop2-word-bank')">.</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop2-answer-box', 'prop2-word-bank')">BrickColor</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop2-answer-box', 'prop2-word-bank')">=</button>
+                                        <button class="word-btn" onclick="addWordTo(this, 'prop2-answer-box', 'prop2-word-bank')">BrickColor.Random()</button>
+                                    </div>
+                                    <p id="prop2-feedback" class="feedback-text" style="font-size: 16px; margin-top: 5px; min-height: 20px;"></p>
+                                </div>
+
+                                <div style="display: flex; gap: 20px; margin-top: 15px;">
+                                    <button class="action-btn red-btn" onclick="resetProps()">🔄 Сбросить всё</button>
+                                    <button class="action-btn" onclick="checkProps()">✅ Проверить оба кода</button>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-14">
+                                <h2 class="blue-heading">Бесконечный цикл 🔁</h2>
+                                <p>Чтобы заставить деталь меняться постоянно (например, мигать или исчезать), мы используем цикл <b>while true do</b>.</p>
+                                <div class="code-box light-theme" style="margin-top: 30px; font-size: 24px;">
+                                    <span class="kw">while true do</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">-- Здесь мы пишем путь и меняем свойство</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">1</span>) <span class="comment">-- Обязательная пауза! Иначе игра зависнет.</span><br>
+                                    <span class="kw">end</span>
+                                </div>
+                                <div class="info-box" style="margin-top: 20px;">
+                                    💡 Всё, что написано внутри цикла (между <b>do</b> и <b>end</b>), будет повторяться бесконечно!
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-15">
+                                <h2 class="blue-heading">Задание 2: Диско-блок 🪩</h2>
+                                <p>Сделай так, чтобы блок постоянно менял цвет! Для этого внутри цикла напиши полный путь к блоку и укажи случайный цвет.</p>
+                                <div class="code-box light-theme" style="margin-top: 20px; font-size: 22px;">
+                                    <span class="kw">while true do</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">-- Напиши путь до детали и поменяй BrickColor на BrickColor.Random()</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">1</span>)<br>
+                                    <span class="kw">end</span>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-16">
+                                <h2 class="blue-heading">Задание 3: Призрачная платформа 👻</h2>
+                                <p>Сделай ловушку! Каждые 2 секунды блок должен становиться прозрачным и сквозь него можно провалиться, а затем он появляется снова.</p>
+                                <div class="code-box light-theme" style="margin-top: 10px; font-size: 18px;">
+                                    <span class="kw">while true do</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">-- 1. Напиши путь и сделай Transparency = 1</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">-- 2. Напиши путь и сделай CanCollide = false</span><br>
+                                    <br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">2</span>)<br>
+                                    <br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">-- 3. Напиши путь и верни Transparency = 0</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">-- 4. Напиши путь и верни CanCollide = true</span><br>
+                                    <br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">2</span>)<br>
+                                    <span class="kw">end</span>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-17">
+                                <h2 class="blue-heading">Задание 4: Блок-Светофор 🚦</h2>
+                                <p>Усложняем задачу! Когда блок красный — он опасный (CanCollide = false). Через 3 секунды он становится зеленым и безопасным (CanCollide = true).</p>
+                                <div class="code-box light-theme" style="margin-top: 10px; font-size: 18px;">
+                                    <span class="kw">while true do</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">-- 1. Сделай BrickColor.new("Really red") и отключи CanCollide</span><br>
+                                    <br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">3</span>)<br>
+                                    <br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">-- 2. Сделай BrickColor.new("Lime green") и включи CanCollide</span><br>
+                                    <br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">3</span>)<br>
+                                    <span class="kw">end</span>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-18">
+                                <h2 class="blue-heading">Задание 5: Ступеньки-обманки ⚖️</h2>
+                                <p>Сделаем две платформы (Part1 и Part2), которые работают по очереди! Пока одна твердая, другая исчезает.</p>
+                                <div class="code-box light-theme" style="margin-top: 10px; font-size: 17px; max-width: 950px;">
+                                    <span class="kw">while true do</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>Part1<span class="op">.</span><span class="prop">Transparency</span> = <span class="num">0</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>Part1<span class="op">.</span><span class="prop">CanCollide</span> = <span class="bool">true</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>Part2<span class="op">.</span><span class="prop">Transparency</span> = <span class="num">0.8</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>Part2<span class="op">.</span><span class="prop">CanCollide</span> = <span class="bool">false</span><br>
+                                    <br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">2</span>)<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">-- А теперь поменяй их местами! Напиши сам:</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>Part1<span class="op">.</span><span class="prop">Transparency</span> = <span class="num">0.8</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>Part1<span class="op">.</span><span class="prop">CanCollide</span> = <span class="bool">false</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>Part2<span class="op">.</span><span class="prop">Transparency</span> = <span class="num">0</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>Part2<span class="op">.</span><span class="prop">CanCollide</span> = <span class="bool">true</span><br>
+                                    <br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">2</span>)<br>
+                                    <span class="kw">end</span>
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-19">
+                                <h2 class="blue-heading">Задание 6: Неоновая радиация ☢️</h2>
+                                <p>Используем свойство <b>Material</b>! Сделаем так, чтобы блок (NeonPart) начинал ярко светиться неоном и предупреждал об опасности.</p>
+                                <div class="code-box light-theme" style="margin-top: 10px; font-size: 18px; max-width: 950px;">
+                                    <span class="kw">while true do</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>NeonPart<span class="op">.</span><span class="prop">Material</span> = Enum.Material.Neon<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>NeonPart<span class="op">.</span><span class="prop">BrickColor</span> = BrickColor.new(<span class="string">"Lime green"</span>)<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">1.5</span>)<br>
+                                    <br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>NeonPart<span class="op">.</span><span class="prop">Material</span> = Enum.Material.Plastic<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">game</span><span class="op">.</span>Workspace<span class="op">.</span>NeonPart<span class="op">.</span><span class="prop">BrickColor</span> = BrickColor.new(<span class="string">"Medium stone grey"</span>)<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">task.wait</span>(<span class="num">1.5</span>)<br>
+                                    <span class="kw">end</span>
+                                </div>
+                                <div class="info-box" style="margin-top: 15px; padding: 15px;">
+                                    💡 Слово <b>Enum.Material</b> помогает нам выбрать нужную текстуру из списка Роблокса!
+                                </div>
+                            </div>
+
+                            <div class="slide" id="slide-20">
+                                <h2 class="blue-heading" style="margin-bottom: 10px;">Финальный тест 🧠</h2>
+                                <p style="margin-bottom: 20px;">Давай проверим твои знания! Ответь на вопросы:</p>
+                                <div class="quiz-block">
+                                    <p>Где в коде хранятся все 3D-модели нашего мира?</p>
+                                    <div class="quiz-grid">
+                                        <button class="quiz-item" onclick="selectAnswer(this, 'q1', false)">game.Properties</button>
+                                        <button class="quiz-item" onclick="selectAnswer(this, 'q1', true)">game.Workspace</button>
+                                        <button class="quiz-item" onclick="selectAnswer(this, 'q1', false)">game.Explorer</button>
+                                    </div>
+                                </div>
+                                <div class="quiz-block">
+                                    <p>Какая команда нужна для создания бесконечного цикла?</p>
+                                    <div class="quiz-grid">
+                                        <button class="quiz-item" onclick="selectAnswer(this, 'q2', true)">while true do</button>
+                                        <button class="quiz-item" onclick="selectAnswer(this, 'q2', false)">task.wait(1)</button>
+                                        <button class="quiz-item" onclick="selectAnswer(this, 'q2', false)">if then</button>
+                                    </div>
+                                </div>
+                                <button class="action-btn" style="margin-top: 10px;" onclick="checkAllAnswers('test-feedback')">Проверить ответы</button>
+                                <p id="test-feedback" class="feedback-text"></p>
+                            </div>
+
+                            <div class="slide" id="slide-21">
+                                <h2 class="blue-heading">Поделись впечатлениями! 💬</h2>
+                                <div class="quiz-block">
+                                    <p>Что тебе больше понравилось на сегодняшнем уроке?</p>
+                                    <div class="quiz-list">
+                                        <button class="quiz-item-wide" onclick="selectFeedback(this, 'f1')">Строить платформы (Моделировать)</button>
+                                        <button class="quiz-item-wide" onclick="selectFeedback(this, 'f1')">Писать скрипты на ловушки (Код)</button>
+                                        <button class="quiz-item-wide" onclick="selectFeedback(this, 'f1')">Понравилось всё вместе!</button>
+                                    </div>
+                                </div>
+
+                                <div class="quiz-block" style="border-color: #f1c40f;">
+                                    <p style="font-weight: bold; color: #d35400;">Оцени сегодняшний урок:</p>
+                                    <div class="emoji-rating-container">
+                                        <button class="emoji-btn" onclick="selectEmoji(this)">😞</button>
+                                        <button class="emoji-btn" onclick="selectEmoji(this)">😐</button>
+                                        <button class="emoji-btn" onclick="selectEmoji(this)">🙂</button>
+                                        <button class="emoji-btn" onclick="selectEmoji(this)">🤩</button>
+                                    </div>
+                                </div>
+
+                                <button class="action-btn" onclick="sendFeedback()">Отправить</button>
+                                <p id="survey-feedback" style="font-size: 18px; font-weight: bold; margin-top: 10px; color: #0074BD;"></p>
+                            </div>
+
+                            <div class="slide" id="slide-22">
+                                <h1 class="roblox-title" style="margin-bottom: 10px; color: #2ecc71;">Вы невероятные молодцы! 🎉</h1>
+                                <div class="happy-emoji-box">
+                                    🥳🏆🚀
+                                </div>
+                                <p style="font-size: 26px; font-weight: bold; color: #0074BD; margin-top: 20px;">Вы блестяще справились со всеми заданиями и создали крутой паркур!</p>
+                                <div class="info-box" style="background: #fff3e0; border-color: #f39c12; margin-top: 30px; border-width: 3px;">
+                                    ⚠️ Обязательно сохраните свой шедевр: нажмите слева вверху <b>FILE</b>, а затем <b>Save to Roblox</b>.
+                                </div>
+                            </div>
+
+                            <div class="navigation">
+                                <button id="prev-btn" class="nav-btn" onclick="changeSlide(-1)">⬅️ Назад</button>
+                                <div class="progress-container">
+                                    <div id="progress-bar"></div>
+                                </div>
+                                <button id="next-btn" class="nav-btn" onclick="changeSlide(1)">Вперед ➡️</button>
+                            </div>
+
+                        </div>
+                        <script src="script.js"></script>
+                    </body>
+                    </html>
